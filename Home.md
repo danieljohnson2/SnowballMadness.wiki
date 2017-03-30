@@ -13,5 +13,6 @@ The basic mechanism consists of using items to create an effect on the snowball.
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/basicmechanic.png?raw=true" width="250">
 
-For example, by placing a TNT block in the inventory slot directly above the thrown snowball in the 9th position on the hotbar, you can create TNT Explosions where the snowball lands.
+For example, by placing a TNT block in the inventory slot directly above the thrown snowball in the 9th position on the hotbar, you can create TNT Explosions where the snowballs land.
 
+<img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/tntexplosions.png?raw=true" width="250">
