@@ -9,7 +9,9 @@ You’ll start with a single snowball in your inventory when you spawn in.
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/snowballhotbar.png?raw=true" width="250">
 
-The basic mechanism consists of using items to create an effect on the snowball. You can do this by placing an item in the inventory slot directly above the hotbar (1-9).
+The basic mechanism consists of using items to create an effect on the snowball. You can do this by placing an item in the inventory slot directly above the hotbar (1-9) location of the thrown snowball.
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/basicmechanic.png?raw=true" width="250">
+
+For example, by placing a TNT block in the inventory slot directly above the thrown snowball in the 9th position on the hotbar, you can create TNT Explosions where the snowball lands.
 
