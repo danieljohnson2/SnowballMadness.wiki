@@ -56,13 +56,13 @@ These are the known snowball effects:
 | Paths    | <img src="http://vignette2.wikia.nocookie.net/minecraft360/images/6/65/WoodenShovel.png/revision/latest?cb=20140922211607" width="50">| Create a grass path where the snowball lands |
 | Magnet Snowballs    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" width="50">| Attract mobs to where the snowball lands |
 | Jet Packs    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/2/25/Firework_Rocket.png?version=4bd17c701677b8598f802fa654fcecb7" width="50">| Fly when you throw the snowball (the trail depends on the firework) |
-* Empty Liquids
-* Fire
-* Mow Lawns
-* Grow Trees
-* Baby Animals
-* Cooler Animals
-* Hostile Mobs
+| Empty Liquids    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/5/52/Bucket.png?version=24f9c2781594858da98fb1742d84147a" width="50">| Clear the lava or water where the snowball lands |
+| Fire    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/7/7e/Flint_and_Steel.png?version=4f0997784531cace38645318ff05728b" width="50">| Create fire where the snowball lands |
+| Mow Lawns    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/d/d1/Shears.png?version=73d0176cbd22ad2de679b4b750874d9f" width="50">| Clear the leaves and grass where the snowball lands |
+| Grow Trees    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/4/43/Oak_Sapling.png?version=7948fd37a780353b10f1ad28061c7c90" width="50">| Grow a tree where the snowball lands (the type of tree depends on the sapling) |
+| Baby Animals    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/3/3d/Leather.png?version=3a16d8fbb65ac105de8d0d90623cae19" width="50"><img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/1/1e/Cooked_Porkchop.png?version=bca5b9cbe160a7b6d0407f7fbffa2751" width="50"><img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/2/26/Egg.png?version=8c33a1c7e036cf07ddd84e03c019662a" width="50">| Spawn a baby animal where the snowball lands (the type of animal depends on the drop item) |
+| Cooler Animals    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/a/a0/String.png?version=43056ddab6249353b2c4fdf14de1123e" width="50"><img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/e/e8/Lead.png?version=fdca74fe500ed8f955e345ecb1f95f2e" width="50">| Spawn a pet cat or dog where the snowball lands |
+| Hostile Mobs    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/2/2c/Bone.png?version=4c6d6376601a1e5b1e48f5a73e0c0be1" width="50"><img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/f/f6/Rotten_Flesh.png?version=d45e45ecf66e1c9ae76038d1bddfd691" width="50"><img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/2/22/Spider_Eye.png?version=08e169db78bded69d105e90481fd8483" width="50"><img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/5/5a/Ender_Pearl.png?version=162f0fb99c0f2fbf91847af2830320e8" width="50">| Spawn a hostile mob where the snowball lands (the type of mob depends on the drop item) |
 * Minion Armies
 * Horrifying Mobs
 * Advance Time
