@@ -39,9 +39,9 @@ Multipliers are how you multiply the effects of a snowball. To use multipliers, 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/multiplier2x.png?raw=true" width="250">
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/multiplier1x.png?raw=true" width="250">
 
-<img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/multiplier.gif?raw=true" width="250">
-
 The snowballs will disperse in all directions, with the number of snowballs based on the chosen multiplier amount. The multiplier snowballs and the item in your inventory will not disappear after throwing the snowball in your hotbar (they're infinite!).
+
+<img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/multiplier.gif?raw=true" width="250">
 
 ## **What are the possible snowball effects?**
 
