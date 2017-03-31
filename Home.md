@@ -79,7 +79,28 @@ The coordinates (negative and positive, in any combination) for placing diamond 
 
 256, 768, 1280, 1792, 2304 and so on (the center of regions with edges at 0, 512, 1024, 1536, 2048). 
 
-An easy way to figure out the right block is to check if its coordinates are divisible by 512. See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot or else the region will be reset! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
+To find the nearest block in your region, take the X and Z coordinates and do the following for each coordinate:
+
+1. Divide the number by 512
+2. Round to the nearest whole number
+3. Multiply by 512
+4. Add 256
+
+For example, if you were standing at `(X,Z) = (1234, 5678)` you would do
+
+1. `1234 / 512 = 2.41015625`
+2. `2.41015625 ≈ 2`
+3. `2 x 512 = 1024`
+4. `1024 + 256 = 1280`
+
+and
+
+1. `5678 / 512 = 11.08984375`
+2. `11.08984375 ≈ 11`
+3. `11 x 512 = 5632`
+4. `5632 + 256 = 5888`
+
+See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot or else the region will be reset! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
 
 
 ## **Who created Snowball Madness?**
