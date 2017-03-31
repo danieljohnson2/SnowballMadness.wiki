@@ -60,7 +60,7 @@ These are the known snowball effects:
 | Paths    | <img src="http://vignette2.wikia.nocookie.net/minecraft360/images/6/65/WoodenShovel.png/revision/latest?cb=20140922211607" width="50">| Create a grass path where the snowball lands |
 | Magnet Snowballs    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" width="50">| Attract mobs to where the snowball lands |
 | Jet Packs    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/2/25/Firework_Rocket.png?version=4bd17c701677b8598f802fa654fcecb7" width="50">| Fly when you throw the snowball (the trail depends on the firework) |
-| Empty Liquids    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/5/52/Bucket.png?version=24f9c2781594858da98fb1742d84147a" width="50">| Clear lava or water where the snowball lands |
+| Empty Liquids    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/5/52/Bucket.png?version=24f9c2781594858da98fb1742d84147a" width="50">| Clear lava and water where the snowball lands |
 | Fire    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/7/7e/Flint_and_Steel.png?version=4f0997784531cace38645318ff05728b" width="50">| Create fire where the snowball lands |
 | Mow Lawns    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/d/d1/Shears.png?version=73d0176cbd22ad2de679b4b750874d9f" width="50">| Clear leaves and grass where the snowball lands |
 | Grow Trees    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/4/43/Oak_Sapling.png?version=7948fd37a780353b10f1ad28061c7c90" width="50">| Grow a tree where the snowball lands (the type of tree depends on the sapling) |
