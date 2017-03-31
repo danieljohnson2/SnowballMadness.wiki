@@ -25,8 +25,6 @@ For example, if you place a TNT block in the inventory slot directly above the s
 
 (Insert .gif of TNT Explosions)
 
-The snowball refills in your hotbar if there is only one left.
-
 ## **What are multipliers?**
 
 Multipliers are how you multiply the effects of a snowball. To use multipliers, you place the desired multiplier amount of snowballs in the inventory slots directly above the hotbar (1-9) location of the thrown snowball, leaving the top slot for the item effect.
@@ -36,7 +34,7 @@ Multipliers are how you multiply the effects of a snowball. To use multipliers, 
 
 (Insert .gif of multipliers)
 
-The snowballs will disperse in all directions, with the number of snowballs based on the chosen multiplier amount.
+The snowballs will disperse in all directions, with the number of snowballs based on the chosen multiplier amount. The snowball refills in your hotbar if there is only one left. The multiplier snowballs and the item in your inventory will not disappear after throwing the snowball in your hotbar (they're infinite!).
 
 ## **What are the possible snowball effects?**
 
