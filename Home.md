@@ -20,7 +20,7 @@ You’ll start with a single snowball in your inventory when you spawn in.
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/snowballhotbar.png?raw=true" width="250">
 
-The basic mechanism consists of using items to create an effect on the snowball where it lands or when you throw it. You can do this by placing an item in the inventory slot directly above the hotbar (1-9) location of the thrown snowball.
+The basic mechanism consists of using items to create an effect on the snowball where it lands or when you throw it. You can do this by placing an item in the inventory slot directly above the hotbar (1-9) location of the thrown snowball. The snowball refills in your hotbar if there is only one left.
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/basicmechanic.png?raw=true" width="250">
 
@@ -39,7 +39,7 @@ Multipliers are how you multiply the effects of a snowball. To use multipliers, 
 
 (Insert .gif of multipliers)
 
-The snowballs will disperse in all directions, with the number of snowballs based on the chosen multiplier amount. The snowball refills in your hotbar if there is only one left. The multiplier snowballs and the item in your inventory will not disappear after throwing the snowball in your hotbar (they're infinite!).
+The snowballs will disperse in all directions, with the number of snowballs based on the chosen multiplier amount. The multiplier snowballs and the item in your inventory will not disappear after throwing the snowball in your hotbar (they're infinite!).
 
 ## **What are the possible snowball effects?**
 
