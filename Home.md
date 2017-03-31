@@ -12,7 +12,7 @@ Log on to **snowball.mymc.io** also known as **192.95.10.130:25565** with a 1.11
 ## **What is SnowballMadness?**
 
 
-SnowballMadness is a radical open source plugin for the Minecraft multiplayer server mod Spigot. The plugin works with vanilla clients, and allows for an experience like no other to exist in the world of Minecraft. Snowball Madness can be played PvP, PvE, with groups of friends, or all of the above.
+SnowballMadness is a radical open source plugin for the Minecraft multiplayer server mod Spigot. The plugin works with vanilla clients, and allows for an experience like no other to exist in the world of Minecraft. Snowball Madness can be played PvP, PvE, with groups of friends, or all of the above. You can watch a full demonstration of the plugin [here](https://youtu.be/1yQRn1iMq9w).
 
 ## **How does SnowballMadness work?**
 
