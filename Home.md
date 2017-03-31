@@ -4,6 +4,7 @@
 4. [What are the possible snowball effects?](#what-are-the-possible-snowball-effects)
 5. [What is the region protection spell and why do I need it?](#what-is-the-region-protection-spell-and-why-do-i-need-it)
 6. [Who created SnowballMadness?](#who-created-snowballmadness)
+7. [How can I support SnowballMadness?](#how-can-i-support-snowballmadness)
 
 ## **What is SnowballMadness?**
 
@@ -77,3 +78,7 @@ The server regenerates at the 6 EST daily server reboot! It does this by resetti
 SnowballMadness was created by Chris Johnson (aka Airwindows). A lot of the initial work was done by his brother Dan, who also advocates open source code.
 
 The server plugin was created as an experiment in game balancing: how can you create a wild anarchy land on a Minecraft server and keep it fun and interesting? Airwindows spent a couple-few years tinkering with Snowball Madness. Part of it was thinking up wild things that can be made to happen using ordinary Minecraft clients (only the server is changed), and part of it's about designing the plugin to bear up under the strain of crazy things happening in the world. SnowballMadness has managed a lot of things that Minecraft plugin makers find difficult, and the hope is for people to enjoy what’s basically an ‘Airwindows Minecraft plugin’: here’s hoping the same spirit shines through!
+
+## **How can I support SnowballMadness?**
+
+This is all supported through [Patreon](https://www.patreon.com/airwindows), though that’s mostly about plugins. However, when Airwindows does other things, there seems no reason not to also share that, especially when it’s a resource like an open Minecraft server. Maybe Airwindows will see you on SnowballMadness sometime!
