@@ -1,7 +1,7 @@
 1. [What is SnowballMadness?](#what-is-snowballmadness)
 2. [How does SnowballMadness work?](#how-does-snowballmadness-work)
 3. [What are multipliers?](#what-are-multipliers)
-4. [What are the possible item effects?](#what-are-the-possible-item-effects)
+4. [What are the possible snowball effects?](#what-are-the-possible-snowball-effects)
 
 ## **What is SnowballMadness?**
 
@@ -37,4 +37,8 @@ Multipliers are how you multiply the effects of a snowball. To use multipliers, 
 
 The snowballs will disperse in all directions, with the number of snowballs based on the chosen multiplier amount.
 
-## **What are the possible item effects?**
+## **What are the possible snowball effects?**
+
+These are the known snowball effects:
+
+*Hi
