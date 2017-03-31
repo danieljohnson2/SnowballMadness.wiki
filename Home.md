@@ -73,7 +73,7 @@ These are the known snowball effects:
 
 ## **What is the region protection spell and why do I need it?**
 
-The server regenerates at the 6 EST daily server reboot! It does this by resetting distinct regions that are 512x512 blocks. If you intend to build persistently you must master the Region Protect spell! Place a diamond block at the center X and Z coordinates (with any Y from bedrock to the 256 height limit) of the region that you want to save and you'll hear a creepy sound if it worked.
+The server regenerates at the 6 EST daily server reboot! It does this by resetting distinct regions that are 512x512 blocks. If you intend to build persistently you must master the Region Protect spell! Place a diamond block at the center X and Z coordinates (with any Y from bedrock to the 256 height limit) of the region that you want to save and you'll hear a [creepy sound](https://soundcloud.com/user-374357662/regionprotect) if it worked.
 
 <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/4/40/Block_of_Diamond.png?version=b2b77de4a7e26e8a00d336dcc7597f69" width="100"> 
 
