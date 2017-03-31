@@ -41,19 +41,21 @@ The snowballs will disperse in all directions, with the number of snowballs base
 
 These are the known snowball effects:
 
-* TNT Explosions
-* Fireworks
-* Lightning Bolts
-* Hyperspeed Horses
-* Torch Grids
-* Place Any Block
-* Miner's Dream Picks
-* Ladders and Vines
-* Glass Sphere
-* Lazor Arrows
-* Paths
-* Magnet Snowballs
-* Jet Packs
+|Snowball Effect| Item          | Description |
+|:-------------:|:-------------:|:-------------:|
+| TNT Explosions     |<img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/1/1e/TNT.png?version=f24c5f0cbb21f451aa5a22a163e48763" width="50">| Explode TNT when you throw the snowball |
+| Fireworks     | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/3/37/Poppy.png?version=f97df6f7d235913ffcb1ea9ea0b01e1d" width="50">| Ignite a firework where the snowball lands (the color of the flower dictates the color of the firework) |
+| Lightning Bolts     | <img src="http://minecraftgaming.ru/wp-content/uploads/2015/10/redstone-torch-e1444218303158.png" width="50">| Bring lightning down where the snowball lands |
+| Hyperspeed Horses     | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/c/ca/Saddle.png" width="50">| Spawn a super fast horse where the snowball lands  |
+| Torch Grids    | <img src="http://wiki.terrafirmacraft.com/images/3/3e/TorchOn.png" width="50">| Spawn a torch where the snowball lands  |
+| Place Any Block    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/7/73/Missing_Texture.png" width="50">| Spawn the chosen block where the snowball lands  |
+| Miner's Dream Picks    | <img src="http://www.minecraftopia.com/images/blocks/diamond_pickaxe.png" width="50">| Automatically excavate ores where the snowball lands (the size of the region depends on the pickaxe used)  |
+| Ladders and Vines   | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/6/63/Ladder.png?version=a1380c6aad135f2456ea1eac81dd9733" width="50"><img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/b/b2/Vines.png?version=f6d4a094598a8ff650057d7e44396169" width="50">| Automatically spawn ladders or vines on all blocks directly below where the snowball lands|
+| Glass Sphere    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/8/88/Glass_Bottle.png?version=9530e7b89f55f10f190a69b3ad34db4d" width="50">| Spawn a glass sphere where the snowball lands (the radius of the glass sphere depends on the amount of glass bottles in the item stack)  |
+| Lazor Arrows    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/4/41/Arrow.png?version=cdbf2a253ba53effe6e52e0d78983aeb" width="50">| Fire an arrow when you throw the snowball  |
+| Paths    | <img src="http://vignette2.wikia.nocookie.net/minecraft360/images/6/65/WoodenShovel.png/revision/latest?cb=20140922211607" width="50">| Create a grass path where the snowball lands |
+| Magnet Snowballs    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" width="50">| Attract mobs to where the snowball lands |
+| Jet Packs    | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/2/25/Firework_Rocket.png?version=4bd17c701677b8598f802fa654fcecb7" width="50">| Fly when you throw the snowball (the trail depends on the firework) |
 * Empty Liquids
 * Fire
 * Mow Lawns
