@@ -1,3 +1,6 @@
+1. [What is SnowballMadness?](#what-is-snowballmadness)
+2. [How does SnowballMadness work?](#how-does-snowballmadness-work)
+
 ## **What is SnowballMadness?**
 
 
@@ -16,3 +19,5 @@ The basic mechanism consists of using items to create an effect on the snowball.
 For example, if you place a TNT block in the inventory slot directly above the snowball in the 9th position on your hotbar, you can create a TNT Explosion where the thrown snowball lands.
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/tntexplosions.png?raw=true" width="250">
+
+(Insert .gif of TNT Explosions)
