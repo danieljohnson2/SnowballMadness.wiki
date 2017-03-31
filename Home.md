@@ -28,7 +28,9 @@ For example, if you place a TNT block in the inventory slot directly above the s
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/tntexplosions.png?raw=true" width="250">
 
-(Insert .gif of TNT Explosions)
+<br />
+
+<img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/Mar-31-2017%2010-26-46.gif?raw=true" width="250">
 
 ## **What are multipliers?**
 
