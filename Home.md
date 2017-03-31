@@ -24,7 +24,7 @@ The basic mechanism consists of using items to create an effect on the snowball 
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/basicmechanic.png?raw=true" width="250">
 
-For example, if you want to create TNT Explosions, you would place a TNT block in the inventory slot directly above the snowball in the 9th position on your hotbar.
+For example, if you want to create a TNT Explosion, you would place a TNT block in the inventory slot directly above the snowball in the 9th position on your hotbar.
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/tntexplosions.png?raw=true" width="250">
 
