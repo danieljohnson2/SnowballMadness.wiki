@@ -102,7 +102,7 @@ and
 3. `11 x 512 = 5632`
 4. `5632 + 256 = 5888`
 
-Then you would place your diamond block at `(X,Z) = (1280, 5888)` and you'll hear a creepy sound if it worked
+Then you would place your diamond block at `(X,Z) = (1280, 5888)` and you'll hear a creepy sound if it worked. It's important to remember that you place the diamond block in the center of the region, so you can build 256 blocks in any direction from the diamond block. Anything past that will be reset if it is in a region not marked as persistent in-game.
 
 See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot or else your region will be reset! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
 
