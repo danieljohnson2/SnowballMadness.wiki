@@ -20,7 +20,7 @@ You’ll start with a single snowball in your inventory when you spawn in.
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/snowballhotbar.png?raw=true" width="250">
 
-The basic mechanism consists of using items to create an effect on the snowball when it lands. You can do this by placing an item in the inventory slot directly above the hotbar (1-9) location of the thrown snowball.
+The basic mechanism consists of using items to create an effect on the snowball where it lands or when you throw it. You can do this by placing an item in the inventory slot directly above the hotbar (1-9) location of the thrown snowball.
 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/basicmechanic.png?raw=true" width="250">
 
@@ -80,7 +80,7 @@ The server regenerates at the 6 EST daily server reboot! It does this by resetti
 
 SnowballMadness was created by Chris Johnson (aka Airwindows). A lot of the initial work was done by his brother Dan, who also advocates open source code. You can visit his site [here](http://www.airwindows.com/).
 
-The server plugin was created as an experiment in game balancing: how can you create a wild anarchy land on a Minecraft server and keep it fun and interesting? Airwindows spent a couple-few years tinkering with Snowball Madness. Part of it was thinking up wild things that can be made to happen using ordinary Minecraft clients (only the server is changed), and part of it's about designing the plugin to bear up under the strain of crazy things happening in the world. SnowballMadness has managed a lot of things that Minecraft plugin makers find difficult, and the hope is for people to enjoy what’s basically an ‘Airwindows Minecraft plugin’: here’s hoping the same spirit shines through!
+The server plugin was created as an experiment in game balancing: how can you create a wild anarchy land on a Minecraft server and keep it fun and interesting? Airwindows spent a couple-few years tinkering with Snowball Madness. Part of it was thinking up wild things that can be made to happen using ordinary Minecraft clients (only the server is changed), and part of it was about designing the plugin to bear up under the strain of crazy things happening in the world. Using the Snowball mechanisms to build up to high level and get lots of stuff is an interesting and novel way to play Minecraft. And making mega-builds in Snowball, perhaps near spawn and perhaps far away, is a great challenge with factors (like horribly powerful mob minions to defend your base from attackers) that just aren’t in the regular game at all! SnowballMadness has managed a lot of things that Minecraft plugin makers find difficult, and the hope is for people to enjoy what’s basically an ‘Airwindows Minecraft plugin’: here’s hoping the same spirit shines through!
 
 ## **How can I support SnowballMadness?**
 
