@@ -1,20 +1,20 @@
 Log on to **snowball.mymc.io** also known as **192.95.10.130:25565** with a 1.11 Minecraft client to play now!
 
-1. [What is SnowballMadness?](#what-is-snowballmadness)
-2. [How does SnowballMadness work?](#how-does-snowballmadness-work)
+1. [What is Snowball Madness?](#what-is-snowball-madness)
+2. [How does Snowball Madness work?](#how-does-snowball-madness-work)
 3. [What are multipliers?](#what-are-multipliers)
 4. [What are the possible snowball effects?](#what-are-the-possible-snowball-effects)
 5. [What is the region protection spell and why do I need it?](#what-is-the-region-protection-spell-and-why-do-i-need-it)
-6. [Who created SnowballMadness?](#who-created-snowballmadness)
-7. [How can I support SnowballMadness?](#how-can-i-support-snowballmadness)
-8. [Where can I get SnowballMadness for my own server?](#where-can-i-get-snowballmadness-for-my-own-server)
+6. [Who created Snowball Madness?](#who-created-snowball-madness)
+7. [How can I support Snowball Madness?](#how-can-i-support-snowball-madness)
+8. [Where can I get Snowball Madness for my own server?](#where-can-i-get-snowball-madness-for-my-own-server)
 
-## **What is SnowballMadness?**
+## **What is Snowball Madness?**
 
 
-SnowballMadness is a radical open source plugin for the Minecraft multiplayer server mod Spigot. The plugin works with vanilla clients, and allows for an experience like no other to exist in the world of Minecraft. SnowballMadness can be played PvP, PvE, with groups of friends, or all of the above. You can watch a full demonstration of the plugin [here](https://youtu.be/1yQRn1iMq9w).
+Snowball Madness is a radical open source plugin for the Minecraft multiplayer server mod Spigot. The plugin works with vanilla clients, and allows for an experience like no other to exist in the world of Minecraft. Snowball Madness can be played PvP, PvE, with groups of friends, or all of the above. You can watch a full demonstration of the plugin [here](https://youtu.be/1yQRn1iMq9w).
 
-## **How does SnowballMadness work?**
+## **How does Snowball Madness work?**
 
 You’ll start with a single snowball in your inventory when you spawn in.
 
@@ -82,18 +82,18 @@ The coordinates (negative and positive, in any combination) for placing diamond 
 An easy way to figure out the right block is to check if its coordinates are divisible by 512 (Google it!). See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot or else the region will be reset! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
 
 
-## **Who created SnowballMadness?**
+## **Who created Snowball Madness?**
 
-SnowballMadness was created by Chris Johnson (aka Airwindows). A lot of the initial work was done by his brother Dan, who also advocates open source code. You can visit his site [here](http://www.airwindows.com/).
+Snowball Madness was created by Chris Johnson (aka Airwindows). A lot of the initial work was done by his brother Dan, who also advocates open source code. You can visit his site [here](http://www.airwindows.com/).
 
 The server plugin was created as an experiment in game balancing: how can you create a wild anarchy land on a Minecraft server and keep it fun and interesting? Airwindows spent a couple-few years tinkering with Snowball Madness. Part of it was thinking up wild things that can be made to happen using ordinary Minecraft clients (only the server is changed), and part of it was about designing the plugin to bear up under the strain of crazy things happening in the world. 
 
-Using the Snowball mechanisms to build up to high level and get lots of stuff is an interesting and novel way to play Minecraft. And making mega-builds in Snowball, perhaps near spawn and perhaps far away, is a great challenge with factors (like horribly powerful mob minions to defend your base from attackers) that just aren’t in the regular game at all! SnowballMadness has managed a lot of things that Minecraft plugin makers find difficult, and the hope is for people to enjoy what’s basically an ‘Airwindows Minecraft plugin’: here’s hoping the same spirit shines through!
+Using the Snowball mechanisms to build up to high level and get lots of stuff is an interesting and novel way to play Minecraft. And making mega-builds in Snowball, perhaps near spawn and perhaps far away, is a great challenge with factors (like horribly powerful mob minions to defend your base from attackers) that just aren’t in the regular game at all! Snowball Madness has managed a lot of things that Minecraft plugin makers find difficult, and the hope is for people to enjoy what’s basically an ‘Airwindows Minecraft plugin’: here’s hoping the same spirit shines through!
 
-## **How can I support SnowballMadness?**
+## **How can I support Snowball Madness?**
 
-This is all supported through [Patreon](https://www.patreon.com/airwindows), though that’s mostly about plugins. However, when Airwindows does other things, there seems no reason not to also share that, especially when it’s a resource like an open Minecraft server. Maybe Airwindows will see you on SnowballMadness sometime!
+This is all supported through [Patreon](https://www.patreon.com/airwindows), though that’s mostly about plugins. However, when Airwindows does other things, there seems no reason not to also share that, especially when it’s a resource like an open Minecraft server. Maybe Airwindows will see you on Snowball Madness sometime!
 
-## **Where can I get SnowballMadness for my own server?**
+## **Where can I get Snowball Madness for my own server?**
 
-SnowballMadness can be downloaded [here](http://www.airwindows.com/wp-content/uploads/2017/03/SnowballMadness.jar_.zip). You can also read the code [here](https://github.com/danieljohnson2/SnowballMadness) on the Github page!
+Snowball Madness can be downloaded [here](http://www.airwindows.com/wp-content/uploads/2017/03/SnowballMadness.jar_.zip). You can also read the code [here](https://github.com/danieljohnson2/SnowballMadness) on the Github page!
