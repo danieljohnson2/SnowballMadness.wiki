@@ -79,7 +79,7 @@ The coordinates (negative and positive, in any combination) for placing diamond 
 
 256, 768, 1280, 1792, 2304 and so on (the center of regions with edges at 0, 512, 1024, 1536, 2048). 
 
-An easy way to figure out the right block is to check if its coordinates are divisible by 512 (Google it!). See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot or else the region will be reset! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
+An easy way to figure out the right block is to check if its coordinates are divisible by 512. See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot or else the region will be reset! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
 
 
 ## **Who created Snowball Madness?**
