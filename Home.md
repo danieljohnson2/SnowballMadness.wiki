@@ -3,6 +3,7 @@
 3. [What are multipliers?](#what-are-multipliers)
 4. [What are the possible snowball effects?](#what-are-the-possible-snowball-effects)
 5. [What is the region protection spell and why do I need it?](#what-is-the-region-protection-spell-and-why-do-i-need-it)
+6. [Who created SnowballMadness?](#who-created-snowballmadness)
 
 ## **What is SnowballMadness?**
 
@@ -69,3 +70,10 @@ These are the known snowball effects:
 ## **What is the region protection spell and why do I need it?**
 
 The server regenerates at the 6 EST daily server reboot! It does this by resetting distinct regions that are 512x512 blocks. If you intend to build persistently you must master the Region Protect spell! Place a diamond block at the center block (from bedrock to the height limit) of the region that you want to save and you'll hear a creepy sound if it worked. The coordinates (negative and positive, in any combination) for placing diamond blocks to protect regions from regenerating are: 256, 768, 1280, 1792, 2304 and so on (the center of regions with edges at 0, 512, 1024, 1536, 2048). An easy way to figure out the right block is to check if its coordinates are divisible by 512 (Google it!). See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot else the region will be reset! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
+
+
+## **Who created SnowballMadness?**
+
+SnowballMadness was created by Chris Johnson (aka Airwindows). A lot of the initial work was done by his brother Dan, who also advocates open source code.
+
+The server plugin was created as an experiment in game balancing: how can you create a wild anarchy land on a Minecraft server and keep it fun and interesting? Airwindows spent a couple-few years tinkering with Snowball Madness. Part of it was thinking up wild things that can be made to happen using ordinary Minecraft clients (only the server is changed), and part of it's about designing the plugin to bear up under the strain of crazy things happening in the world. SnowballMadness has managed a lot of things that Minecraft plugin makers find difficult, and the hope is for people to enjoy what’s basically an ‘Airwindows Minecraft plugin’: here’s hoping the same spirit shines through!
