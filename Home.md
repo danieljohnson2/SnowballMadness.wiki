@@ -76,6 +76,7 @@ These are the known snowball effects:
 The server regenerates at the 6 EST daily server reboot! It does this by resetting distinct regions that are 512x512 blocks. If you intend to build persistently you must master the Region Protect spell! Place a diamond block at the center block (from bedrock to the height limit) of the region that you want to save and you'll hear a creepy sound if it worked. 
 
 The coordinates (negative and positive, in any combination) for placing diamond blocks to protect regions from regenerating are: 
+
 256, 768, 1280, 1792, 2304 and so on (the center of regions with edges at 0, 512, 1024, 1536, 2048). 
 
 An easy way to figure out the right block is to check if its coordinates are divisible by 512 (Google it!). See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot else the region will be reset! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
