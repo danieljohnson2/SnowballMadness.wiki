@@ -2,6 +2,7 @@
 2. [How does SnowballMadness work?](#how-does-snowballmadness-work)
 3. [What are multipliers?](#what-are-multipliers)
 4. [What are the possible snowball effects?](#what-are-the-possible-snowball-effects)
+5. [What is the region protection spell and why do I need it?](#what-is-the-region-protection-spell-and-why-do-i-need-it)
 
 ## **What is SnowballMadness?**
 
@@ -66,3 +67,7 @@ These are the known snowball effects:
 | Minion Armies   | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/2/2c/Bone.png?version=4c6d6376601a1e5b1e48f5a73e0c0be1" width="50">| Spawn a personal minion where the snowball lands (CAUTION* if your XP is not strong enough it will attack you!) |
 | Horrifying Mobs   | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/9/9b/Poisonous_Potato.png?version=b42f6bed2e340e1d205cfac6fa7e78b4" width="50">| Spawn a horrifying mob where the snowball lands |
 | Advance Time  | <img src="https://hydra-media.cursecdn.com/minecraft.gamepedia.com/3/35/Clock.png?version=817c62af403482e9ed1b86925de88c0b" width="50">| Advance time on the entire server when the snowball lands |
+
+## **What is the region protection spell and why do I need it?**
+
+The server regenerates at the 6 EST daily server reboot! It does this by resetting distinct regions that are 512x512 blocks. If you intend to build persistently you must master the Region Protect spell! Place a diamond block at the center block (from bedrock to the height limit) of the region that you want to save and you'll hear a creepy sound if it worked. The coordinates (negative and positive, in any combination) for placing diamond blocks to protect regions from regenerating are: 256, 768, 1280, 1792, 2304 and so on (the center of regions with edges at 0, 512, 1024, 1536, 2048). An easy way to figure out the right block is to check if the coordinates are divisible by 512 (Google it!). See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
