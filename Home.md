@@ -41,4 +41,26 @@ The snowballs will disperse in all directions, with the number of snowballs base
 
 These are the known snowball effects:
 
-*Hi
+* TNT Explosions
+* Fireworks
+* Lightning Bolts
+* Hyperspeed Horses
+* Torch Grids
+* Place Any Block
+* Miner's Dream Picks
+* Ladders and Vines
+* Glass Sphere
+* Lazor Arrows
+* Paths
+* Magnet Snowballs
+* Jet Packs
+* Empty Liquids
+* Fire
+* Mow Lawns
+* Grow Trees
+* Baby Animals
+* Cooler Animals
+* Hostile Mobs
+* Minion Armies
+* Horrifying Mobs
+* Advance Time
