@@ -78,7 +78,7 @@ The server regenerates at the 6 EST daily server reboot! It does this by resetti
 
 ## **Who created SnowballMadness?**
 
-SnowballMadness was created by Chris Johnson (aka Airwindows). A lot of the initial work was done by his brother Dan, who also advocates open source code. You can visit his site [here](http://www.airwindows.com/)
+SnowballMadness was created by Chris Johnson (aka Airwindows). A lot of the initial work was done by his brother Dan, who also advocates open source code. You can visit his site [here](http://www.airwindows.com/).
 
 The server plugin was created as an experiment in game balancing: how can you create a wild anarchy land on a Minecraft server and keep it fun and interesting? Airwindows spent a couple-few years tinkering with Snowball Madness. Part of it was thinking up wild things that can be made to happen using ordinary Minecraft clients (only the server is changed), and part of it's about designing the plugin to bear up under the strain of crazy things happening in the world. SnowballMadness has managed a lot of things that Minecraft plugin makers find difficult, and the hope is for people to enjoy what’s basically an ‘Airwindows Minecraft plugin’: here’s hoping the same spirit shines through!
 
