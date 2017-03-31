@@ -18,7 +18,7 @@ Snowball Madness is a radical open source plugin for the Minecraft multiplayer s
 
 You’ll start with a single snowball in your inventory when you spawn in.
 
-<img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/snowballhotbar.png?raw=true" width="250">
+<img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/hotbar.png?raw=true" width="250">
 
 The basic mechanism consists of using items to create an effect on the snowball where it lands or when you throw it. You can do this by placing an item in the inventory slot directly above the hotbar (1-9) location of the thrown snowball.
 
