@@ -95,4 +95,4 @@ This is all supported through [Patreon](https://www.patreon.com/airwindows), tho
 
 ## **Where can I get SnowballMadness for my own server?**
 
-SnowballMadness can be downloaded [here](http://www.airwindows.com/wp-content/uploads/2017/03/SnowballMadness.jar_.zip). You can also read the code here on the Github page!
+SnowballMadness can be downloaded [here](http://www.airwindows.com/wp-content/uploads/2017/03/SnowballMadness.jar_.zip). You can also read the code [here](https://github.com/danieljohnson2/SnowballMadness) on the Github page!
