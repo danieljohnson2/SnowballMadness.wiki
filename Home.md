@@ -104,7 +104,7 @@ and
 
 Then you would place your diamond block at `(X,Z) = (1280, 5888)` and you'll hear a creepy sound if it worked
 
-See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot or else the region will be reset! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
+See to it that your diamond block isn’t destroyed before the 6 EST daily server reboot or else your region will be reset! For that reason, it’s safe to play rough with the Snowball Madness server: damage you do will most likely go away by the next day. Also, by the nature of this game mechanic it’s fine to travel far away from spawn: only regions marked persistent in-game will stay, so explore all you want.
 
 
 ## **Who created Snowball Madness?**
