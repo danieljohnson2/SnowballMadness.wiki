@@ -30,7 +30,7 @@ For example, if you want to create a TNT Explosion, you would place a TNT block 
 
 Then you can throw the snowball in the 9th position on your hotbar to create a TNT Explosion where the thrown snowball lands.
 
-<img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/Mar-31-2017%2010-26-46.gif?raw=true" width="250">
+<img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/basicmechanic.gif?raw=true" width="250">
 
 ## **What are multipliers?**
 
@@ -39,7 +39,7 @@ Multipliers are how you multiply the effects of a snowball. To use multipliers, 
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/multiplier2x.png?raw=true" width="250">
 <img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/multiplier1x.png?raw=true" width="250">
 
-(Insert .gif of multipliers)
+<img src="https://github.com/skinnydippingcucumber/simpleplugin/blob/master/multiplier.gif?raw=true" width="250">
 
 The snowballs will disperse in all directions, with the number of snowballs based on the chosen multiplier amount. The multiplier snowballs and the item in your inventory will not disappear after throwing the snowball in your hotbar (they're infinite!).
 
