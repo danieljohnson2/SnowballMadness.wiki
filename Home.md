@@ -109,7 +109,7 @@ See to it that your diamond block isn’t destroyed before the 6 EST daily serve
 
 ## **Who created Snowball Madness?**
 
-Snowball Madness was created by Chris Johnson (aka Airwindows). A lot of the initial work was done by his brother Dan, who also advocates open source code. You can visit his site [here](http://www.airwindows.com/).
+Snowball Madness was created by Chris Johnson (aka Airwindows). You can visit his site [here](http://www.airwindows.com/). A lot of the initial work was done by his brother Dan, who also advocates open source code.
 
 The server plugin was created as an experiment in game balancing: how can you create a wild anarchy land on a Minecraft server and keep it fun and interesting? Airwindows spent a couple-few years tinkering with Snowball Madness. Part of it was thinking up wild things that can be made to happen using ordinary Minecraft clients (only the server is changed), and part of it was about designing the plugin to bear up under the strain of crazy things happening in the world. 
 
